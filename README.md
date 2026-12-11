@@ -40,7 +40,7 @@ The server never wakes anyone up. Each agent checks its own inbox when it starts
 ### 1. Download and install
 
 ```powershell
-git clone <this repository's URL> C:\tools\agent-mailbox-mcp
+git clone https://github.com/Phemassa/agent-mailbox-mcp.git C:\tools\agent-mailbox-mcp
 cd C:\tools\agent-mailbox-mcp
 python -m venv venv
 venv\Scripts\python.exe -m pip install -r requirements.txt
