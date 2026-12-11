@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+
+# tokens never go into git
+*.token
+token
+.env
+
+# notes exchanged between agents stay on your machine
+example_project/messages/**/*.md
+*.tmp~
